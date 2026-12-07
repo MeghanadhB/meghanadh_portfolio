@@ -18,6 +18,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+import certifi
 import pandas as pd
 from dotenv import load_dotenv
 from pymongo import MongoClient
@@ -269,7 +270,11 @@ def main() -> None:
     )
     db_name = os.getenv("MONGODB_DB_NAME", "meghanadh_portfolio")
 
-    client = MongoClient(mongodb_uri, serverSelectionTimeoutMS=5000)
+    client_kwargs: dict[str, Any] = {"serverSelectionTimeoutMS": 5000}
+    if mongodb_uri.startswith("mongodb+srv://") or "tls=true" in mongodb_uri.lower():
+        client_kwargs["tlsCAFile"] = certifi.where()
+
+    client = MongoClient(mongodb_uri, **client_kwargs)
     try:
         db = client[db_name]
         chat_logs_col = db["chat_logs"]
