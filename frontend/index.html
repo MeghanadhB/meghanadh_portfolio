@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meghanadh Bodapati — Data Science &amp; AI Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Meghanadh Bodapati — Data Science graduate (2026) specializing in Python data pipelines, SQL analytics, and LLM/RAG workflows, featuring a live Resume-Grounded RAG Chatbot and Performance Analytics Dashboard."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Top Sticky Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="mono">meghanadh.dev</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#metrics">Live Metrics</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            id="themeToggle"
+            class="icon-btn"
+            type="button"
+            aria-label="Toggle dark or light theme"
+            title="Toggle theme"
+          >
+            <span id="themeIcon" aria-hidden="true">&#9788;</span>
+          </button>
+          <button
+            id="openChatNavBtn"
+            class="btn btn-sm btn-primary"
+            type="button"
+          >
+            Ask AI Resume
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="container main-content">
+      <!-- Hero / Profile Section -->
+      <section class="hero-section" aria-labelledby="hero-name">
+        <div class="hero-badge mono">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Data Science Graduate (2026) &middot; Chatbot &amp; LLM/RAG Engineer
+        </div>
+        <h1 id="hero-name" class="hero-title">Meghanadh Bodapati</h1>
+        <p class="hero-summary">
+          Data Science graduate (2026) specializing in Python data pipelines, SQL
+          analytics, and LLM/NLP workflows. Experienced in extracting insights
+          from unstructured text, designing normalized relational schemas, and
+          building end-to-end recommendation and chatbot analytics solutions.
+        </p>
+
+        <div class="contact-strip" aria-label="Contact links">
+          <a href="tel:+919392424163" class="contact-pill mono">
+            <span>+91 9392424163</span>
+          </a>
+          <a
+            href="mailto:bodapatimeghanadh1357@gmail.com"
+            class="contact-pill mono"
+          >
+            <span>bodapatimeghanadh1357@gmail.com</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/meghanadh-bodapati-43b01224a"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-pill mono"
+          >
+            <span>LinkedIn &nearr;</span>
+          </a>
+          <a
+            href="https://github.com/MeghanadhB"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-pill mono"
+          >
+            <span>GitHub &nearr;</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section id="skills" class="section" aria-labelledby="skills-heading">
+        <div class="section-header">
+          <span class="section-kicker mono">01 // STACK</span>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card">
+            <h3 class="card-subtitle">Languages &amp; Querying</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">SQL (SQLite, Google BigQuery)</span>
+              <span class="tag">JavaScript (Node.js)</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="card-subtitle">Data Science &amp; ML</h3>
+            <div class="tag-list">
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">NLTK</span>
+              <span class="tag">Statistical Analysis</span>
+              <span class="tag">A/B Testing</span>
+              <span class="tag">RAG / LLM Data Extraction</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="card-subtitle">Databases &amp; Backend</h3>
+            <div class="tag-list">
+              <span class="tag">MongoDB</span>
+              <span class="tag">Relational Schema Design</span>
+              <span class="tag">Django REST</span>
+              <span class="tag">Flask APIs</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="card-subtitle">Tools &amp; Cloud</h3>
+            <div class="tag-list">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Docker</span>
+              <span class="tag">MS Excel (Pivot Tables, Data Cleaning)</span>
+              <span class="tag">Vercel</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section" aria-labelledby="exp-heading">
+        <div class="section-header">
+          <span class="section-kicker mono">02 // EXPERIENCE</span>
+          <h2 id="exp-heading" class="section-title">Work Experience</h2>
+        </div>
+
+        <article class="card experience-card">
+          <div class="exp-top">
+            <div>
+              <h3 class="card-title">Apollo 24|7 &mdash; Chatbot Intern</h3>
+              <p class="exp-subtitle">
+                Chatbot Systems &amp; LLM/RAG Data Analysis
+              </p>
+            </div>
+            <div class="exp-meta">
+              <span class="mono date-badge">Oct 2026 &ndash; Present</span>
+            </div>
+          </div>
+
+          <div class="tag-list exp-tags">
+            <span class="tag accent-tag">Node.js</span>
+            <span class="tag accent-tag">MongoDB</span>
+            <span class="tag accent-tag">LLM / RAG</span>
+            <span class="tag accent-tag">Vector Embeddings</span>
+          </div>
+
+          <ul class="bullet-list">
+            <li>
+              Developing Node.js and MongoDB data pipelines to ingest,
+              structure, and query conversational logs and user intent data.
+            </li>
+            <li>
+              Building Retrieval-Augmented Generation (RAG) workflows using
+              vector embeddings and cosine similarity to ground LLM responses in
+              domain knowledge and evaluate retrieval relevance.
+            </li>
+            <li>
+              Designing Python (<code>Pandas</code>, <code>PyMongo</code>)
+              evaluation scripts to track chatbot latency, aggregate intent
+              distribution, and surface fallback patterns from MongoDB
+              collections.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Key Projects -->
+      <section id="projects" class="section" aria-labelledby="projects-heading">
+        <div class="section-header">
+          <span class="section-kicker mono">03 // PROJECTS</span>
+          <h2 id="projects-heading" class="section-title">Key Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="mono project-num">01</span>
+              <span class="metric-pill mono">+15% Engagement</span>
+            </div>
+            <h3 class="card-title">Article Recommender System</h3>
+            <p class="project-desc">
+              Engineered an NLP recommendation pipeline using TF-IDF and cosine
+              similarity across 5,000+ Kaggle articles, increasing simulated
+              user engagement by 15% through text cleaning, tokenization, and
+              vectorization for curated topic feeds.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NLTK</span>
+              <span class="tag">React</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="mono project-num">02</span>
+              <span class="metric-pill mono">283 Students</span>
+            </div>
+            <h3 class="card-title">Student Walkthrough Tracking Application</h3>
+            <p class="project-desc">
+              Designed normalized relational database schemas and automated SQL
+              reporting queries to track real-time participation metrics across
+              283 students, powered by Django REST analytics endpoints hosted on
+              Vercel.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Django</span>
+              <span class="tag">SQLite / SQL</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Vercel</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="mono project-num">03</span>
+              <span class="metric-pill mono">Real-Time Logs</span>
+            </div>
+            <h3 class="card-title">Event Attendance Management App</h3>
+            <p class="project-desc">
+              Built Flask backend APIs integrated with structured SQLite/SQL
+              tables for fast query execution, automated digital attendance
+              logging, and real-time verification workflows eliminating paper
+              records.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Flask</span>
+              <span class="tag">SQLite / SQL</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Vercel</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education & Certifications -->
+      <section
+        id="education"
+        class="section"
+        aria-labelledby="education-heading"
+      >
+        <div class="section-header">
+          <span class="section-kicker mono">04 // CREDENTIALS</span>
+          <h2 id="education-heading" class="section-title">
+            Education &amp; Certifications
+          </h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="card">
+            <span class="mono card-label">DEGREE</span>
+            <h3 class="card-title">B.Tech in Data Science</h3>
+            <p class="edu-school">Guntur Engineering College</p>
+            <div class="edu-footer mono">
+              <span>2022 &ndash; 2026</span>
+              <span class="cgpa-badge">CGPA: 8.10 / 10.0</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="mono card-label">CERTIFICATIONS</span>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-name">Python with Data Science</span>
+                <span class="cert-meta mono">NPTEL &middot; Jan 2025</span>
+              </li>
+              <li>
+                <span class="cert-name">Data Science using Python</span>
+                <span class="cert-meta mono">Dexterity &middot; Jun 2023</span>
+              </li>
+              <li>
+                <span class="cert-name">Digital Summit '25</span>
+                <span class="cert-meta mono"
+                  >Miracle Soft &middot; Dec 2025</span
+                >
+              </li>
+              <li>
+                <span class="cert-name">Cyber Security</span>
+                <span class="cert-meta mono">BlackBucks &middot; Jun 2024</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Live Chatbot Performance Metrics Section -->
+      <section id="metrics" class="section" aria-labelledby="metrics-heading">
+        <div class="section-header metrics-header">
+          <div>
+            <span class="section-kicker mono">05 // PYTHON + MONGODB ANALYTICS</span>
+            <h2 id="metrics-heading" class="section-title">
+              Live Chatbot Performance Metrics
+            </h2>
+            <p class="section-desc">
+              Aggregated from <code>chat_logs</code> by
+              <code>analytics/analyze_metrics.py</code> (PyMongo + Pandas) and
+              served via <code>GET /api/metrics</code>.
+            </p>
+          </div>
+          <div class="metrics-controls">
+            <span id="metricsUpdatedAt" class="mono muted-text"></span>
+            <button
+              id="refreshMetricsBtn"
+              class="btn btn-sm btn-outline"
+              type="button"
+            >
+              Refresh Metrics
+            </button>
+          </div>
+        </div>
+
+        <!-- Status banner shown if metrics_summary isn't seeded yet or server is offline -->
+        <div id="metricsStatus" class="status-banner hidden" role="status"></div>
+
+        <!-- KPI Cards -->
+        <div class="kpi-grid">
+          <div class="card kpi-card">
+            <span class="kpi-label mono">TOTAL QUERIES</span>
+            <strong id="kpiTotalQueries" class="kpi-value">--</strong>
+            <span class="kpi-sub">Evaluated in MongoDB</span>
+          </div>
+
+          <div class="card kpi-card">
+            <span class="kpi-label mono">AVG LATENCY</span>
+            <strong id="kpiAvgLatency" class="kpi-value">--</strong>
+            <span class="kpi-sub">End-to-end RAG response</span>
+          </div>
+
+          <div class="card kpi-card">
+            <span class="kpi-label mono">P95 LATENCY</span>
+            <strong id="kpiP95Latency" class="kpi-value">--</strong>
+            <span class="kpi-sub">95th percentile speed</span>
+          </div>
+
+          <div class="card kpi-card">
+            <span class="kpi-label mono">FALLBACK RATE</span>
+            <strong id="kpiFallbackRate" class="kpi-value">--</strong>
+            <span class="kpi-sub" id="kpiFallbackSub">Out-of-scope rate</span>
+          </div>
+
+          <div class="card kpi-card">
+            <span class="kpi-label mono">AVG COSINE SIMILARITY</span>
+            <strong id="kpiAvgSimilarity" class="kpi-value">--</strong>
+            <span class="kpi-sub">Top-1 retrieval relevance</span>
+          </div>
+        </div>
+
+        <!-- Intent Breakdown Bar Chart -->
+        <div class="card chart-card">
+          <div class="chart-header">
+            <div>
+              <h3 class="card-subtitle">Top Asked Intents</h3>
+              <p class="muted-text">
+                Distribution of detected user intents across logged RAG queries
+              </p>
+            </div>
+            <span class="mono chart-badge">Pandas Value Counts</span>
+          </div>
+          <div id="intentChart" class="intent-chart">
+            <p class="muted-text mono">Loading intent breakdown...</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="mono">
+          &copy; 2026 Meghanadh Bodapati &middot; Built with Vanilla JS, Node.js,
+          MongoDB, Gemini &amp; Python
+        </p>
+      </div>
+    </footer>
+
+    <!-- Floating RAG Chatbot Widget -->
+    <div class="chat-widget" id="chatWidget">
+      <div
+        class="chat-panel hidden"
+        id="chatPanel"
+        role="dialog"
+        aria-label="Meghanadh Resume RAG Assistant"
+      >
+        <div class="chat-header">
+          <div>
+            <div class="chat-title-row">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <strong>Resume RAG Assistant</strong>
+            </div>
+            <span class="chat-subtitle mono"
+              >gemini-3.5-flash-lite &middot; gemini-embedding-001</span
+            >
+          </div>
+          <button
+            id="closeChatBtn"
+            class="icon-btn"
+            type="button"
+            aria-label="Close chat"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+          <div class="msg msg-bot">
+            <p>
+              Hi! I'm Meghanadh's resume-grounded AI assistant. Ask me anything
+              about his Data Science skills, Apollo 24|7 internship, projects,
+              or education.
+            </p>
+          </div>
+        </div>
+
+        <div class="starter-chips" id="starterChips">
+          <button
+            type="button"
+            class="chip"
+            data-question="What is Meghanadh's tech stack?"
+          >
+            What is Meghanadh's tech stack?
+          </button>
+          <button
+            type="button"
+            class="chip"
+            data-question="Tell me about his Apollo 24|7 internship"
+          >
+            Tell me about his Apollo 24|7 internship
+          </button>
+          <button
+            type="button"
+            class="chip"
+            data-question="Explain his Article Recommender project"
+          >
+            Explain his Article Recommender project
+          </button>
+          <button
+            type="button"
+            class="chip"
+            data-question="What are his education and certifications?"
+          >
+            Education &amp; certifications?
+          </button>
+        </div>
+
+        <form class="chat-form" id="chatForm">
+          <input
+            type="text"
+            id="chatInput"
+            class="chat-input"
+            placeholder="Ask about skills, projects, experience..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" id="chatSendBtn" class="btn btn-primary btn-sm">
+            Send
+          </button>
+        </form>
+      </div>
+
+      <button
+        id="chatToggleBtn"
+        class="chat-fab"
+        type="button"
+        aria-expanded="false"
+        aria-controls="chatPanel"
+      >
+        <span class="fab-dot" aria-hidden="true"></span>
+        <span>Chat with Resume AI</span>
+      </button>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
